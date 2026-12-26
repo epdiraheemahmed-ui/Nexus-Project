@@ -1,0 +1,4 @@
+/login /index.html 301
+/login.html /index.html 301
+/overview /dashboard.html 301
+/reports /analytics.html 301

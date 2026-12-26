@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NEXUS">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#19c8f0"/><stop offset=".5" stop-color="#5b6bff"/><stop offset="1" stop-color="#e04bb5"/></linearGradient></defs>
+<path d="M32 3.5 57 18v28L32 60.500 7 46V18z" fill="#0b1236" stroke="url(#g)" stroke-width="3.500" stroke-linejoin="round"/>
+<path d="M21 43V21l22 22V21" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#fff"><circle cx="21" cy="21" r="3.600"/><circle cx="43" cy="43" r="3.600"/><circle cx="21" cy="43" r="3.600"/><circle cx="43" cy="21" r="3.600"/></g></svg>
